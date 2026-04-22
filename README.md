@@ -125,6 +125,7 @@ This project delivers a complete end-to-end machine learning pipeline for analyz
 ```
 walmart_Sales_Analysis/
 ├── README.md                           # Project documentation
+├── requirements.txt                    # Python dependencies
 ├── walmart_Sales_Analysis.ipynb        # Main Jupyter notebook
 ├── LICENSE                             # MIT License
 └── [Dataset CSV file]                  # Walmart sales data
@@ -251,17 +252,7 @@ The analysis generates:
 
 ## 📋 Requirements
 
-```
-numpy>=1.19.0
-pandas>=1.1.0
-matplotlib>=3.3.0
-seaborn>=0.11.0
-scikit-learn>=0.23.0
-xgboost>=1.3.0
-lightgbm>=3.1.0
-statsmodels>=0.12.0
-tensorflow>=2.4.0
-```
+All required packages are listed in `requirements.txt`. See [Installation](#installation) section above for setup instructions.
 
 ---
 
